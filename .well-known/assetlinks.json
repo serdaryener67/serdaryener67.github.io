@@ -38,5 +38,13 @@
       "package_name": "kasaci.serdaryener67.twa",
       "sha256_cert_fingerprints": ["07:B0:21:EA:9E:9A:B7:0D:81:2F:63:2C:51:97:24:7B:22:C6:3B:98:C3:86:2B:E0:74:D7:E8:98:55:82:2C:E9"]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ilac.serdaryener67.twa",
+      "sha256_cert_fingerprints": ["A1:63:15:CA:4E:C3:17:52:44:FD:54:AB:5D:86:3A:DB:2D:8D:26:84:0E:4B:B6:5F:B1:B5:9E:52:DE:9D:3C:13"]
+    }
   }
 ]
