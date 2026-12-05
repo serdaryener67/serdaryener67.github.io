@@ -23,4 +23,12 @@
       "sha256_cert_fingerprints": ["2F:19:9C:19:C2:E0:CF:A8:F2:9B:99:59:EF:88:A4:18:72:50:5C:69:FF:5F:2B:6F:CD:A8:A2:AF:6E:BF:41:A8"]
     }
   }
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.serdaryener67.ikdv2",
+        "sha256_cert_fingerprints": ["BA:F9:10:B5:E3:72:F8:46:EF:55:70:0C:C9:B9:F5:A8:E3:0E:C9:E3:7D:E6:80:8B:E0:AE:2D:88:32:DF:62:C4"]
+    }
+  }
 ]
