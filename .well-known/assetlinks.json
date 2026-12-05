@@ -1,4 +1,5 @@
-[{
+[
+  {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
@@ -13,4 +14,13 @@
       "package_name": "com.serdaryener.yazihane.kozalak",
       "sha256_cert_fingerprints": ["5D:15:AF:82:F4:AC:48:5B:30:8C:02:84:A3:9A:50:8A:AD:EB:D4:6E:6E:66:D4:A9:0F:1E:4F:CE:DA:EE:F4:EE"]
     }
-  }]
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.emlakpro.test",
+      "sha256_cert_fingerprints": ["2F:19:9C:19:C2:E0:CF:A8:F2:9B:99:59:EF:88:A4:18:72:50:5C:69:FF:5F:2B:6F:CD:A8:A2:AF:6E:BF:41:A8"]
+    }
+  }
+]
