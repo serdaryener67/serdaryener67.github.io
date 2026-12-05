@@ -30,5 +30,13 @@
       "package_name": "io.github.serdaryener67.ikdv2",
       "sha256_cert_fingerprints": ["BA:F9:10:B5:E3:72:F8:46:EF:55:70:0C:C9:B9:F5:A8:E3:0E:C9:E3:7D:E6:80:8B:E0:AE:2D:88:32:DF:62:C4"]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "kasaci.serdaryener67.twa",
+      "sha256_cert_fingerprints": ["24:4F:61:32:B9:3D:56:55:74:1E:0A:3C:59:94:33:D3:80:7A:7F:3D:09:FD:85:EB:76:E5:65:68:40:1B:14:18"]
+    }
   }
 ]
